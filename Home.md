@@ -1,6 +1,6 @@
 # Simple Servlet
 
-Introducing the **world's leading** basic java servlet.
+Introducing the **world's most basic** java servlet.
 
 ### Plethora of functionalities
 
